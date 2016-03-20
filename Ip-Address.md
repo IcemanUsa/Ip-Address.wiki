@@ -1,6 +1,8 @@
 
 IPv4 is the fourth version of the core protocols for experiencing standard network operations. Despite having thesixth version, IPv4 is serving many users for their internet needs. IPv4 usespacket data and help administrators to surf on the internet.
 
+![](http://www.axis.com/techsup/prtsrv/technotes/add_printer/img/addprinter9.JPG)
+
 IPv6 is the recently developed version of Internet Protocol. It deals with problems of IPv4 address exhaustion and is intended to replace it soon. IPv6 also provides an identification of the computer type in the network and routes the traffic easily across the internet.
 
 Typically, the version of Internet Protocol is the layer in the networking platform to communicate worldwide. Networking routers will help to connect your computer system with IPv4 and IPv6 versions of Internet Protocols.According to the type of router, the version of Internet Protocol is set.
